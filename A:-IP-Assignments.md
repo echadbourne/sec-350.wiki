@@ -7,3 +7,4 @@ Below find the ip addresses of all of the class vms:
 | fw01-elizabeth | WAN | 10.0.17.131 |
 | fw01-elizabeth | DMZ | 172.16.50.2 |
 | fw01-elizabeth | LAN | 172.16.150.2 |
+| web01-elizabeth | DMZ | 172.16.50.3 |
