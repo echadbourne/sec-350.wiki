@@ -35,6 +35,14 @@ Set the default gateway and DNS server to the WAN gateway, 10.0.17.2
 
 Commit + save
 
+### Configuring for NAT and DNS Forwarding
+
+Configure a ruleset to set up ip masquerading from anything on the 172.16.50.0/29 network:
+ - `set nat source rule 10 description "NAT FROM DMZ to WAN"`
+ - `set nat source rule 10 outbound-interface eth0` - sets it to the wan interface, so anything going out from that interface applies
+ - `set nat source rule 10 source address 172.16.50.0/29` - defines it for this network
+ - `set nat source rule 10 translation address masquerade` - set the address scheme to masquerade
+
 ## Web-01
 
 I set the ip information according to [[IP Assignments|A: IP Assignments]] using the `nmtui` tool, then created an "echadbourne" user and added it to the wheel group. I referenced the specifics for this from one of my old labs, found [here](https://github.com/echadbourne/ChadbourneSYS-255/wiki/Lab03Linux)
