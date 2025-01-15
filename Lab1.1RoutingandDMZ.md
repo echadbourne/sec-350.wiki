@@ -5,3 +5,19 @@ To start with, I reset the champuser password to one I know well, and created a 
 I also updated the hostname to rw01-elizabeth with `sudo hostnamectl set-hostname rw01-elizabeth`
 
 Then I set the ip address to 10.0.17.31 with a gateway and dns of 10.0.17.2 (I accidently typed 10.0.17.21 initially, caught it immediately, went to fix it, and the vm won't accept the new ip address so I restarted)
+
+After the restart things were working well, and I could access the internet, so thats is for the rw01 setup
+
+## FW01
+
+To begin with, I set the hostname of the firewall with `set system host-name [name]`, as seen below
+
+![image](https://github.com/user-attachments/assets/369fb936-f830-47b2-bce5-4574f308e782)
+
+You can check the status of interfaces with `show interfaces`, and in the initial setup you want to make sure there are no dhcp assignments. If there are any, make sure to delete them:
+ - `delete interfaces ethernet [interface name] address dhcp` (then `commit` and `save`)
+
+I didn't have any dhcp interfaces, so I moved on
+
+Make sure to set interface descriptions with `set interfaces ethernet [interface name] description [description]`
+
