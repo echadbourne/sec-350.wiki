@@ -21,3 +21,20 @@ I didn't have any dhcp interfaces, so I moved on
 
 Make sure to set interface descriptions with `set interfaces ethernet [interface name] description [description]`
 
+![image](https://github.com/user-attachments/assets/6e9b0c27-eec4-4e5f-9170-a1406332c0de)
+
+Then set the interface ip addresses with `set interfaces ethernet eth[x] address [address]/[mask]`
+
+![image](https://github.com/user-attachments/assets/c9219a4f-9dca-4013-ae10-064b2f9c8094)
+
+### Gateway and DNS
+
+Set the default gateway and DNS server to the WAN gateway, 10.0.17.2
+ - `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
+ - `set system name-server 10.0.17.2`
+
+Commit + save
+
+## Web-01
+
+[]
