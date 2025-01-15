@@ -37,4 +37,5 @@ Commit + save
 
 ## Web-01
 
-[]
+I set the ip information according to [[IP Assignments|A: IP Assignments]] using the `nmtui` tool, then created an "echadbourne" user and added it to the wheel group. I referenced the specifics for this from one of my old labs, found [here](https://github.com/echadbourne/ChadbourneSYS-255/wiki/Lab03Linux)
+
