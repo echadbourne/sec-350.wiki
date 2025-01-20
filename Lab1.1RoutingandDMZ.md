@@ -47,3 +47,6 @@ Configure a ruleset to set up ip masquerading from anything on the 172.16.50.0/2
 
 I set the ip information according to [[IP Assignments|A: IP Assignments]] using the `nmtui` tool, then created an "echadbourne" user and added it to the wheel group. I referenced the specifics for this from one of my old labs, found [here](https://github.com/echadbourne/ChadbourneSYS-255/wiki/Lab03Linux)
 
+Setting up the dns forwarding
+
+![image](https://github.com/user-attachments/assets/6a252714-bb07-472c-a384-1aecd2087b4e)
