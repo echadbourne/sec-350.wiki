@@ -43,10 +43,17 @@ Configure a ruleset to set up ip masquerading from anything on the 172.16.50.0/2
  - `set nat source rule 10 source address 172.16.50.0/29` - defines it for this network
  - `set nat source rule 10 translation address masquerade` - set the address scheme to masquerade
 
-## Web-01
+## Web01
 
 I set the ip information according to [[IP Assignments|A: IP Assignments]] using the `nmtui` tool, then created an "echadbourne" user and added it to the wheel group. I referenced the specifics for this from one of my old labs, found [here](https://github.com/echadbourne/ChadbourneSYS-255/wiki/Lab03Linux)
 
-Setting up the dns forwarding
+Setting up the dns forwarding (on the firewall)
 
 ![image](https://github.com/user-attachments/assets/6a252714-bb07-472c-a384-1aecd2087b4e)
+
+## Log01
+
+I used the same methods to set up the ip and hostname information for log01 according to [[IP Assignments|A: IP Assignments]] and for setting up my "echadbourne" user
+
+![image](https://github.com/user-attachments/assets/1530bde2-74ad-4723-9c8d-e206a682727d)
+
