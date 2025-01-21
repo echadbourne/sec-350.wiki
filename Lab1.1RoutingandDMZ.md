@@ -57,3 +57,5 @@ I used the same methods to set up the ip and hostname information for log01 acco
 
 ![image](https://github.com/user-attachments/assets/1530bde2-74ad-4723-9c8d-e206a682727d)
 
+![image](https://github.com/user-attachments/assets/afd67a7d-97a2-4903-b3e8-b0f3f8d316f4)
+
