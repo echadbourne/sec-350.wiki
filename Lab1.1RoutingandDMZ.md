@@ -51,6 +51,19 @@ Setting up the dns forwarding (on the firewall)
 
 ![image](https://github.com/user-attachments/assets/6a252714-bb07-472c-a384-1aecd2087b4e)
 
+### Installing httpd:
+
+`sudo yum install httpd`
+
+Then set up the firewall to allow http and https:
+ - `sudo firewall-cmd --add-service=http --permanent`
+ - `sudo firewall-cmd --add-service=https --permanent`
+ - `sudo firewall-cmd --reload`
+
+Then start the httpd service: `sudo systemctl start httpd`
+
+![image](https://github.com/user-attachments/assets/2911b0ef-41dd-4ff1-8431-618bce92c0f8)
+
 ## Log01
 
 I used the same methods to set up the ip and hostname information for log01 according to [[IP Assignments|A: IP Assignments]] and for setting up my "echadbourne" user
