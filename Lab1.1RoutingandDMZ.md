@@ -90,3 +90,7 @@ I then permanently added ports 514 for tcp and udp to the firewall with:
  - `sudo firewall-cmd --permanent --add-port=514/tcp`
  - `sudo firewall-cmd --permanent --add-port=514/udp`
  - `sudo firewall-cmd --reload`
+
+> Note: you can check the current firewall rules with `sudo firewall-cmd --list-all`
+> 
+> ![image](https://github.com/user-attachments/assets/9258bf2d-ae46-4498-b29f-7a35a7a49f6b)
