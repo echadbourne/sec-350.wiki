@@ -34,3 +34,5 @@ Configure a ruleset to set up ip masquerading from anything on the 172.16.50.0/2
  - `set nat source rule 10 outbound-interface eth0` - sets it to the wan interface, so anything going out from that interface applies
  - `set nat source rule 10 source address 172.16.50.0/29` - defines it for this network
  - `set nat source rule 10 translation address masquerade` - set the address scheme to masquerade
+
+_ALWAYS Commit and Save!_
