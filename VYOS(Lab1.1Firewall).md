@@ -1,4 +1,4 @@
-*This information is taken from [[Lab1.1|Lab1.1RoutingandDMZ]] and has been separated for ease of use
+*This information is taken from [[Lab1.1|Lab1.1RoutingandDMZ]] and has been separated for ease of use*
 
 ## FW01
 
