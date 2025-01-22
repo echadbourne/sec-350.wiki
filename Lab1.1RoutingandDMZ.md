@@ -82,3 +82,8 @@ I used the same methods to set up the ip and hostname information for log01 acco
 
 ![image](https://github.com/user-attachments/assets/afd67a7d-97a2-4903-b3e8-b0f3f8d316f4)
 
+I checked the status of `rsyslog` with `systemctl status rsyslog` and it was installed and running 
+
+![image](https://github.com/user-attachments/assets/36318b88-e29d-4c53-b116-0b6de70e3949)
+
+
