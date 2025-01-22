@@ -86,4 +86,7 @@ I checked the status of `rsyslog` with `systemctl status rsyslog` and it was ins
 
 ![image](https://github.com/user-attachments/assets/36318b88-e29d-4c53-b116-0b6de70e3949)
 
-
+I then permanently added ports 514 for tcp and udp to the firewall with:
+ - `sudo firewall-cmd --permanent --add-port=514/tcp`
+ - `sudo firewall-cmd --permanent --add-port=514/udp`
+ - `sudo firewall-cmd --reload`
