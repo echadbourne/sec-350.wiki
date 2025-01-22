@@ -82,6 +82,11 @@ And I created the file `/etc/rsyslog.d/sec350.conf` with the following contents:
 
 ![image](https://github.com/user-attachments/assets/da1ccef9-1c6b-4473-bb23-5b1effa0c008)
 
+> This means the following:
+> user=syslog facility
+> notice=syslog priority
+> @=UDP, @@ means TCP, so we are only going to send UDP
+> 172.16.50.5=Remote Syslog Server
 
 ## Log01
 
