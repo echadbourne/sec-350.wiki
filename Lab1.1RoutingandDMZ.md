@@ -88,6 +88,13 @@ And I created the file `/etc/rsyslog.d/sec350.conf` with the following contents:
 > @=UDP, @@ means TCP, so we are only going to send UDP
 > 172.16.50.5=Remote Syslog Server
 
+To test logging, on log01 do `sudo tail -f /var/log/messages`, and on the web01 use the local logging tool to send a message via logs, like so:
+ - `logger -t test TESTFROMWEB01TOLOG01`
+
+This is how the logs appear on Log01
+
+![image](https://github.com/user-attachments/assets/7eec38d7-6b42-4860-9e7e-3c26f2d7385e)
+
 ## Log01
 
 I used the same methods to set up the ip and hostname information for log01 according to [[IP Assignments|A: IP Assignments]] and for setting up my "echadbourne" user
