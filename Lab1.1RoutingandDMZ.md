@@ -74,6 +74,15 @@ Then start the httpd service: `sudo systemctl start httpd`
 
 ![image](https://github.com/user-attachments/assets/2911b0ef-41dd-4ff1-8431-618bce92c0f8)
 
+### Logging
+
+I needed to install rsyslog on web01 with `sudo yum install rsyslog`
+
+And I created the file `/etc/rsyslog.d/sec350.conf` with the following contents:
+
+![image](https://github.com/user-attachments/assets/da1ccef9-1c6b-4473-bb23-5b1effa0c008)
+
+
 ## Log01
 
 I used the same methods to set up the ip and hostname information for log01 according to [[IP Assignments|A: IP Assignments]] and for setting up my "echadbourne" user
@@ -94,3 +103,13 @@ I then permanently added ports 514 for tcp and udp to the firewall with:
 > Note: you can check the current firewall rules with `sudo firewall-cmd --list-all`
 > 
 > ![image](https://github.com/user-attachments/assets/9258bf2d-ae46-4498-b29f-7a35a7a49f6b)
+
+Them uncomment the lines under "Provides UDP syslog reception" and "Provides TCP syslog reception" in the file `/ect/rsyslog`
+
+![image](https://github.com/user-attachments/assets/dc99c38b-3d35-49cd-9192-f0a02d504801)
+
+And restart the rsyslog service with `sudo systemctl restart rsyslog`
+
+Verify that log01 is listening on the appropriate ports with `netstat -tupan | grep 514`
+
+![image](https://github.com/user-attachments/assets/7f6a0c34-92ab-45ac-af1a-9fd1298e50a1)
