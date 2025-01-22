@@ -8,6 +8,16 @@ Then I set the ip address to 10.0.17.31 with a gateway and dns of 10.0.17.2 (I a
 
 After the restart things were working well, and I could access the internet, so thats is for the rw01 setup
 
+### Networking and access to the DMZ
+
+Once I set up the web server I needed to use `netplan` to properly configure the networking information and routing to web01 in dmz. It took a few tries, but this is the netplan yaml I settled on (with indentation of 2 spaces)
+
+![image](https://github.com/user-attachments/assets/aa4010aa-e24e-4768-bb9b-55ea82f65a68)
+
+To apply this netplan I used `sudo netplan apply` and then I could access both the worldwide internet and my web server
+
+![image](https://github.com/user-attachments/assets/92f86a9f-02b8-4894-a507-edbcf36f7cb6)
+
 ## FW01
 
 To begin with, I set the hostname of the firewall with `set system host-name [name]`, as seen below
