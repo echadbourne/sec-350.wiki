@@ -36,6 +36,7 @@ Create a mew log on web01 with `logger -t SEC350 Testing Web01>log01 custom rsys
 Then, on **WEB01** change the configuration file to add a new line, as shown
 
 > Make sure to not do this on log01 as it can create a logging loop
+> This is how you add authpriv logging to most of the linux distros we are using
 
 ![image](https://github.com/user-attachments/assets/aa4cfcdf-f9e0-4117-b1a1-be7904f0d5df)
 
