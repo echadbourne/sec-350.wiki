@@ -28,3 +28,14 @@ Navigate to the directory `/etc/rsyslog.d` and get the new config file:
  - `sudo wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`
 
 `sudo systemctl restart rsyslog` then cat the new file `cat 03-sec350.conf`
+
+Create a mew log on web01 with `logger -t SEC350 Testing Web01>log01 custom rsyslog configuration` then find the log, as shown below:
+
+![image](https://github.com/user-attachments/assets/59cb4a72-ba47-4394-8d4c-bf2ecb9f083f)
+
+Then, on **WEB01** change the configuration file to add a new line, as shown
+
+> Make sure to not do this on log01 as it can create a logging loop
+
+![image](https://github.com/user-attachments/assets/aa4cfcdf-f9e0-4117-b1a1-be7904f0d5df)
+
