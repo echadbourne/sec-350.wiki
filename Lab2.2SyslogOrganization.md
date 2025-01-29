@@ -23,3 +23,8 @@ I then set up chrome remote desktop. To do this I navigated to the remote deskto
 Re-comment the indicated modules:
 
 ![image](https://github.com/user-attachments/assets/49d43436-297a-44bf-8115-28d9c2edb227)
+
+Navigate to the directory `/etc/rsyslog.d` and get the new config file:
+ - `sudo wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`
+
+`sudo systemctl restart rsyslog` then cat the new file `cat 03-sec350.conf`
