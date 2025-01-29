@@ -13,3 +13,7 @@ Then on the firewall configure the nat rule:
 And the DNS Forwarding
 
 ![image](https://github.com/user-attachments/assets/f009f8b9-9f19-4706-b949-18a6b6a52b5d)
+
+I then set up chrome remote desktop. To do this I navigated to the remote desktop page, downloaded the package, and used `sudo dpkg -i [name]` to unzip and run the file. Then I finished the setup via ssh and set a pin. If you need to fix the dpkg install, use `sudo apt --fix broken install`
+
+> Another command that might work in this situation is `tar -xzvf`
