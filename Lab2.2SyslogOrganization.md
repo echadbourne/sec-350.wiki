@@ -43,3 +43,19 @@ Restart rsyslog and generate some failed password logs by sshing from rw01, they
 
 ![image](https://github.com/user-attachments/assets/4ced177e-1460-4629-8fd2-efec5fea9e47)
 
+## Fixing Tree
+
+The repo for yum was broken and needed to be fixed. 
+
+In order to do this I made a backup of the existing repo:
+ - `sudo mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.bak`
+
+Then created a new repo file: `sudo nano /etc/yum.repos.d/CentOS-Base.repo` With the following content:
+
+![image](https://github.com/user-attachments/assets/97c09841-d846-4e38-8bd6-86ce338ef266)
+
+Cleaned and created a new cache with:
+ - `sudo yum clean all`
+ - `sudo yum makecache`
+
+Then finally: `sudo yum install -y tree`
