@@ -9,3 +9,4 @@ Below find the ip addresses of all of the class vms:
 | fw01-elizabeth | LAN | 172.16.150.2 |
 | web01-elizabeth | DMZ | 172.16.50.3 |
 | log01-elizabeth | DMZ (Initially) | 172.16.50.5 |
+| mgmt01-elizabeth | LAN | 172.16.150.10 |
