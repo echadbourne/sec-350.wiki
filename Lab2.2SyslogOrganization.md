@@ -39,3 +39,7 @@ Then, on **WEB01** change the configuration file to add a new line, as shown
 
 ![image](https://github.com/user-attachments/assets/aa4cfcdf-f9e0-4117-b1a1-be7904f0d5df)
 
+Restart rsyslog and generate some failed password logs by sshing from rw01, they will appear as below:
+
+![image](https://github.com/user-attachments/assets/4ced177e-1460-4629-8fd2-efec5fea9e47)
+
