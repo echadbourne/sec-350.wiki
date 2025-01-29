@@ -17,3 +17,9 @@ And the DNS Forwarding
 I then set up chrome remote desktop. To do this I navigated to the remote desktop page, downloaded the package, and used `sudo dpkg -i [name]` to unzip and run the file. Then I finished the setup via ssh and set a pin. If you need to fix the dpkg install, use `sudo apt --fix broken install`
 
 > Another command that might work in this situation is `tar -xzvf`
+
+## Creating a custom conf file for log01
+
+Re-comment the indicated modules:
+
+![image](https://github.com/user-attachments/assets/49d43436-297a-44bf-8115-28d9c2edb227)
