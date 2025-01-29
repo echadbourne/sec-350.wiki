@@ -1,6 +1,10 @@
-*This information is taken from [[Lab1.1|Lab1.1RoutingandDMZ]] and has been separated for ease of use*
+*This information is oritinally taken from [[Lab1.1|Lab1.1RoutingandDMZ]] and has been separated for ease of use*
 
 ## FW01
+
+### Initial setup
+
+Reset the user password with: `set system login user [username] authentication plaintext-password [password`
 
 To begin with, I set the hostname of the firewall with `set system host-name [name]`, as seen below
 
