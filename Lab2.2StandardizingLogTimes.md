@@ -8,7 +8,7 @@ Locate the module that tells rsyslog to use a certain time format and uncomment 
 
 Then `systemctl restart rsyslog` and enter a new message for the log
  - `logger -t test [message]`
- - Find the message with 'cat /var/log/rsyslog | grep [message]`
+ - Find the message with `cat /var/log/rsyslog | grep [message]`
 
 ### Xubuntu Module
 
