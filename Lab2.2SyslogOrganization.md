@@ -75,3 +75,5 @@ Copy the public key to log01:
 Verify the key is in authorized keys on log01:
  - `ssh echadbourne@172.16.50.5`
  - `cat ~/.ssh/authorized_keys`
+
+![image](https://github.com/user-attachments/assets/7cf1c3e8-4c3a-45a5-a8f0-e6795bfc725c)
