@@ -60,3 +60,18 @@ Cleaned and created a new cache with:
  - `sudo yum makecache`
 
 Then finally: `sudo yum install -y tree`
+
+## SSH key
+
+If you wanted to set up an ssh key to streamline connections between computers in the network, this is how you can do it
+
+log into mgmt01:
+ - `ssh adminuser@172.16.150.10`
+ - `ssh-keygen -t rsa` - generate a key
+
+Copy the public key to log01:
+ - `ssh-copy-id echadbourne@172.16.50.5`
+
+Verify the key is in authorized keys on log01:
+ - `ssh echadbourne@172.16.50.5`
+ - `cat ~/.ssh/authorized_keys`
