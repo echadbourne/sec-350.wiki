@@ -13,3 +13,6 @@ https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?us
 | log01-elizabeth | DMZ (Initially) | 172.16.50.5 |
 | mgmt01-elizabeth | LAN | 172.16.150.10 |
 | wks01-elizabeth | LAN | 172.16.150.50 |
+| fwmgmt-elizabeth | LAN | 172.16.150.3 |
+| fwmgmt-elizabeth | MGMT | 172.16.200.2 |
+| mgmt02-elizabet | MGMT | 172.16.200.11 |
