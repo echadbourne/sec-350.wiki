@@ -1,6 +1,8 @@
 Below find the ip addresses of all of the class vms:
  - DMZ is on a /29 subnet, all others are /24
 
+https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?usp=sharing&ouid=108675871640017444027&rtpof=true&sd=true
+
 | Host | Network | IP Address |
 | --- | --- | --- |
 | rw01-elizabeth | WAN | 10.0.17.31 |
