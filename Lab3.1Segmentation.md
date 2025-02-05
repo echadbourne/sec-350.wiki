@@ -22,6 +22,16 @@ Then the DNS forwarding, like so:
 
 ![image](https://github.com/user-attachments/assets/a61cfa23-a97a-4a81-b7fa-499e92abb5e1)
 
+### Setting RIP protocol
+
+On fw01:
+ - `set protocols rip interface eth2` - enable rip
+ - `set protocols rip network 172.16.50.0/29` - advertise dmz network
+
+On fwmgmt:
+ - `set protocols rip interface eth0`
+ - `set protocols rip network 172.16.200.0/28`
+
 ## Other Notes
 
 Install wazuh 4.1, install java (jdk) first
