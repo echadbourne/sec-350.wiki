@@ -32,6 +32,15 @@ On fwmgmt:
  - `set protocols rip interface eth0`
  - `set protocols rip network 172.16.200.0/28`
 
+## Wazuh
+
+Added a new user - NOTE make sure to use adduser for a more complete experience and to avoid a home directory not being created for a user
+
+Netplan config:
+
+![image](https://github.com/user-attachments/assets/c41b381b-17f2-4f06-85d4-b0259e9db5af)
+
+
 ## Other Notes
 
 Install wazuh 4.1, install java (jdk) first
