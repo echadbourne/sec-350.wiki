@@ -12,3 +12,4 @@ https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?us
 | web01-elizabeth | DMZ | 172.16.50.3 |
 | log01-elizabeth | DMZ (Initially) | 172.16.50.5 |
 | mgmt01-elizabeth | LAN | 172.16.150.10 |
+| wks01-elizabeth | LAN | 172.16.150.50 |
