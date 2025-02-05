@@ -51,6 +51,9 @@ On web01 remove the custom rsyslog config:
 On fw01 remove the rsyslog host setting
  - `delete system syslog host 172.16.50.5`
 
+Export configs from both firewalls with:
+ - `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`
+
 ## Other Notes
 
 BEFORE INSTALLING WAZUH:
