@@ -34,15 +34,28 @@ On fwmgmt:
 
 ## Wazuh
 
-Added a new user - NOTE make sure to use adduser for a more complete experience and to avoid a home directory not being created for a user
+Added a new user
+
+> NOTE make sure to use adduser for a more complete experience and to avoid a home directory not being created for a user
 
 Netplan config:
 
 ![image](https://github.com/user-attachments/assets/c41b381b-17f2-4f06-85d4-b0259e9db5af)
 
+### Remove old configs
+
+On web01 remove the custom rsyslog config:
+ - `sudo rm /etc/rsyslog.d/sec350.conf`
+ - `sudo systemctl restart rsyslog`
+
+On fw01 remove the rsyslog host setting
+ - `delete system syslog host 172.16.50.5`
 
 ## Other Notes
 
-Install wazuh 4.1, install java (jdk) first
+BEFORE INSTALLING WAZUH:
+- Update jump
+- Install jdk
+- Install Wazuh 4.10
 
 After installing wazuh take a picture of the default password
