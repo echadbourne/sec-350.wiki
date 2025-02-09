@@ -1,2 +1,8 @@
 Install wazuh:
  - `curl -sO https://packages.wazuh.com/4.7/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i`
+
+*Make sure to screenshot or somehow save the long password provided at the end*
+
+Once the installation is complete, access the dashboard at https://172.16.200.10:443 and log in with the password provided
+
+![image](https://github.com/user-attachments/assets/dac50033-ed45-48fc-a881-6e10b40cac8f)
