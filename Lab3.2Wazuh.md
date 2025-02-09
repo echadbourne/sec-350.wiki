@@ -6,3 +6,8 @@ Install wazuh:
 Once the installation is complete, access the dashboard at https://172.16.200.10:443 and log in with the password provided
 
 ![image](https://github.com/user-attachments/assets/dac50033-ed45-48fc-a881-6e10b40cac8f)
+
+Find the groups, Dropdown next to logo > Management > Groups
+ - Make a new one called "linux"
+
+![image](https://github.com/user-attachments/assets/9d77cf06-bcee-480b-b823-09a46115783d)
