@@ -1,3 +1,5 @@
+## Installation
+
 Install wazuh:
  - `curl -sO https://packages.wazuh.com/4.7/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i`
 
@@ -25,3 +27,15 @@ Then you start the agent with these commands:
  - `sudo systemctl daemon-reload`
  - `sudo systemctl enable wazuh-agent`
  - `sudo systemctl start wazuh-agent`
+
+![image](https://github.com/user-attachments/assets/bf81a2a3-6486-4178-b29f-16f0d81a00fa)
+
+## File structure
+
+A quick google told me that most wazuh things (or at least the conf file) are located in the /var/ossec, so I looked around in there and found some logs, and the conf file, which is located in /var/ossec/etc/ossec.conf
+
+For example, here is the tree structure of logs and etc:
+
+![image](https://github.com/user-attachments/assets/6063bdd7-e62f-4347-b5ca-ea91f39c694c)
+
+![image](https://github.com/user-attachments/assets/0976b3e6-aaa8-42dc-a467-7ce9d69b4156)
