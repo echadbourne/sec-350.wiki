@@ -6,9 +6,16 @@ I figured out the syntax using this:
 
 Basically you are writing things to a configuration file using commands, such as `set firewall name WAN-to-DMZ rule 10 destination port 80` inserts "port 80" into the destination configuration of rule 10 for the firewall name WAN-to-DMZ, as shown in the screenshots. As such, this lab will mostly just be screenshots of the final configuration and not the commands, since that's faster.
 
+You can also check configuration changes before committing and saving:
+
+![image](https://github.com/user-attachments/assets/9b570514-bf57-4a45-8972-47cc60b69ea0)
+
 ## WAN/DMZ connections
 
 Rules for allowing only web01 website to the internet
+
+![image](https://github.com/user-attachments/assets/3f75bba5-5f79-448d-926c-cffc8008c94b)
+
 
 ![image](https://github.com/user-attachments/assets/86c87877-fb58-40c5-885e-1fe5da4d757d)
 
