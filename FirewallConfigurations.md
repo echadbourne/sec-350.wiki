@@ -1,3 +1,5 @@
+Can also be found [[here|https://github.com/echadbourne/sec-350/tree/main/fw-configs/week3]]
+
 ## FW01
 
 set interfaces ethernet eth0 address '10.0.17.131/24'
