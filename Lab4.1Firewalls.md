@@ -107,3 +107,11 @@ Then did the wazuh rule (10), similar to on fw01
 ![image](https://github.com/user-attachments/assets/ef3ff3c6-9de7-44f9-b2d8-be8e73951b56)
 
 Next was 443/tcp from mgmt01 on LAN to wazuh
+
+<img width="555" alt="Screenshot 2025-02-19 at 11 57 47 AM" src="https://github.com/user-attachments/assets/49efd577-4915-42c3-b1f5-50b4156a20ce" />
+
+ - Like the previous specific port one, I needed to declare the port on the destination and not the source, only the source address can go in the source section
+
+Next the ssh rule with port 22
+
+
