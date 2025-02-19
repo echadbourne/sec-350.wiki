@@ -46,6 +46,8 @@ To start with I made a new rule for http communication from LAN to web01, defini
 Then I made a rule for mgmt01 and port 22, using source instead of destination
 ![image](https://github.com/user-attachments/assets/b4ab9422-5954-4593-ae3a-fc708a2ae26e)
 
+> Turns out I made a little mistake on rule 10, I put the address 172.16.150.2 instead of 172.16.50.3, in order to fix this I "deleted" that line in the old config: `delete firewall name LAN-to-DMZ rule 10 destination address 172.16.150.2` and replaced it with the proper set: `set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3` then commit and save
+
 ## WAN/LAN Connections
 
 For this section I set it up similar to the DMZ with the following config:
