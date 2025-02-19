@@ -75,4 +75,14 @@ Then associated those policies with their appropriate zones
 # Firewall MGMT
 
 Create LAN and MGMT Zones
- - Eth0 - 
+ - Eth0 - LAN
+ - Eth1 - MGMT
+
+**Always set the zones up first**
+
+![image](https://github.com/user-attachments/assets/11ba7c2b-1cdd-4ba6-9876-198455f377c2)
+
+Create the firewalls with default-action drop and enable-default-log
+
+![image](https://github.com/user-attachments/assets/f001c77e-fb4f-499a-b7b9-bb149d9de023)
+
