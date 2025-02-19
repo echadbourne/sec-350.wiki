@@ -36,6 +36,19 @@ Rules for allowing wazuh messages from the agent to the server
 Rule 1 allowing established connections to continue
 
 
+## WAN/LAN Connections
+
+For this section I set it up similar to the DMZ with the following config:
+
+![image](https://github.com/user-attachments/assets/bd65a758-e1f4-4630-97b6-29139f9105ab)
+
+Allow established connections to continue:
+
+![image](https://github.com/user-attachments/assets/19796a52-9e18-4f22-b6cb-cbd65a286a71)
+
+Then associated those policies with their appropriate zones
+
+![image](https://github.com/user-attachments/assets/2cae46fd-52e6-44e4-a1e2-2e358d09dd56)
 
 
 
