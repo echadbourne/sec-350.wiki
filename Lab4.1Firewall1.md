@@ -43,6 +43,8 @@ To start with I made a new rule for http communication from LAN to web01, defini
 
 ![image](https://github.com/user-attachments/assets/494419f3-8dde-4cac-aa2c-9f2adf5fe2a0)
 
+Then I made a rule for mgmt01 and port 22, using source instead of destination
+![image](https://github.com/user-attachments/assets/b4ab9422-5954-4593-ae3a-fc708a2ae26e)
 
 ## WAN/LAN Connections
 
