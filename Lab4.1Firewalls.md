@@ -97,3 +97,13 @@ Requirements:
  - Allows 443/tcp from mgmt01 on LAN to wazuh
  - Allows 22/tcp from mgmt01 on LAN to wazuh
  - Allows established traffic back through the related firewall
+
+I started with rule 1 to allow established connections through
+
+![image](https://github.com/user-attachments/assets/2261fcfd-f9d3-411e-852d-8adf98d00ddb)
+
+Then did the wazuh rule (10), similar to on fw01
+
+![image](https://github.com/user-attachments/assets/ef3ff3c6-9de7-44f9-b2d8-be8e73951b56)
+
+Next was 443/tcp from mgmt01 on LAN to wazuh
