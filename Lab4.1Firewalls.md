@@ -114,4 +114,14 @@ Next was 443/tcp from mgmt01 on LAN to wazuh
 
 Next the ssh rule with port 22
 
+<img width="389" alt="Screenshot 2025-02-19 at 1 06 09 PM" src="https://github.com/user-attachments/assets/4b64a53f-5a9a-4978-8d20-f5f524c5a7b1" />
+
+## MGMT-to-LAN
+
+Requirements:
+ - Allows MGMT to initiate any connection to the LAN
+ - Allows MGMT to initiate any connection to the DMZ
+ - Allows established traffic back again
+
+Again, I started with rule 1 to allow established traffic back again, same as the last ruleset
 
