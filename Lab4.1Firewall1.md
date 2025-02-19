@@ -39,6 +39,10 @@ Reference wazuh setup to set the following ports in the firewall:
  - 80/tcp LAN to web01
  - 22/tcp mgmt01 to DMZ
 
+To start with I made a new rule for http communication from LAN to web01, defining the address 172.16.150.2 and port 80 (those of the web server and http) to be allowed in the firewall
+
+![image](https://github.com/user-attachments/assets/494419f3-8dde-4cac-aa2c-9f2adf5fe2a0)
+
 
 ## WAN/LAN Connections
 
