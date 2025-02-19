@@ -49,8 +49,7 @@ Then I made a rule for mgmt01 and port 22, using source instead of destination
 > Turns out I made a little mistake on rule 10, I put the address 172.16.150.2 instead of 172.16.50.3, in order to fix this I "deleted" that line in the old config: `delete firewall name LAN-to-DMZ rule 10 destination address 172.16.150.2` and replaced it with the proper set: `set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3` then commit and save
 > After this little fix the connection from wks and web01 worked fine
 >
-> 
-![image](https://github.com/user-attachments/assets/9289031a-bc8d-46a1-9899-16c5f7552947)
+> ![image](https://github.com/user-attachments/assets/9289031a-bc8d-46a1-9899-16c5f7552947)
 
 
 ## WAN/LAN Connections
