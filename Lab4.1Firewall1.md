@@ -43,14 +43,18 @@ To start with I made a new rule for http communication from LAN to web01, defini
 
 ![image](https://github.com/user-attachments/assets/494419f3-8dde-4cac-aa2c-9f2adf5fe2a0)
 
-Then I made a rule for mgmt01 and port 22, using source instead of destination
-![image](https://github.com/user-attachments/assets/b4ab9422-5954-4593-ae3a-fc708a2ae26e)
-
 > Turns out I made a little mistake on rule 10, I put the address 172.16.150.2 instead of 172.16.50.3, in order to fix this I "deleted" that line in the old config: `delete firewall name LAN-to-DMZ rule 10 destination address 172.16.150.2` and replaced it with the proper set: `set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3` then commit and save
 > After this little fix the connection from wks and web01 worked fine
 >
 > ![image](https://github.com/user-attachments/assets/9289031a-bc8d-46a1-9899-16c5f7552947)
 
+Then I made a rule for mgmt01 and port 22, using source instead of destination
+
+![image](https://github.com/user-attachments/assets/b4ab9422-5954-4593-ae3a-fc708a2ae26e)
+
+> I actually had to change this later to specify the source as the address, and the destination with just the port, since ports don't work with source
+>
+> ![image](https://github.com/user-attachments/assets/9f87bf3e-da53-40aa-b471-c08cd70fb85a)
 
 ## WAN/LAN Connections
 
@@ -66,6 +70,4 @@ Then associated those policies with their appropriate zones
 
 ![image](https://github.com/user-attachments/assets/2cae46fd-52e6-44e4-a1e2-2e358d09dd56)
 
-
-## DMZ/LAN Connections
 
