@@ -51,4 +51,8 @@ Then associated those policies with their appropriate zones
 ![image](https://github.com/user-attachments/assets/2cae46fd-52e6-44e4-a1e2-2e358d09dd56)
 
 
+## DMZ/LAN Connections
 
+Reference wazuh setup to set the following ports in the firewall:
+ - 80/tcp LAN to web01
+ - 22/tcp mgmt01 to DMZ
