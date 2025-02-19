@@ -125,3 +125,7 @@ Requirements:
 
 Again, I started with rule 1 to allow established traffic back again, same as the last ruleset
 
+<img width="552" alt="Screenshot 2025-02-19 at 1 09 04 PM" src="https://github.com/user-attachments/assets/1abc6e1f-c38d-4cba-8b8d-ae7e44d3e5dd" />
+
+Then rule 10 to allow any connection to the LAN
+
