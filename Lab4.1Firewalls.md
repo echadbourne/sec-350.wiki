@@ -1,3 +1,5 @@
+# Firewall01
+
 I figured out the syntax using this:
 
 ![image](https://github.com/user-attachments/assets/1a9ff357-bd80-465f-ba3c-db9c9bbd6f4d)
@@ -70,4 +72,7 @@ Then associated those policies with their appropriate zones
 
 ![image](https://github.com/user-attachments/assets/2cae46fd-52e6-44e4-a1e2-2e358d09dd56)
 
+# Firewall MGMT
 
+Create LAN and MGMT Zones
+ - Eth0 - 
