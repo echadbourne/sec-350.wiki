@@ -35,6 +35,10 @@ Rules for allowing wazuh messages from the agent to the server
 
 Rule 1 allowing established connections to continue
 
+Reference wazuh setup to set the following ports in the firewall:
+ - 80/tcp LAN to web01
+ - 22/tcp mgmt01 to DMZ
+
 
 ## WAN/LAN Connections
 
@@ -53,6 +57,3 @@ Then associated those policies with their appropriate zones
 
 ## DMZ/LAN Connections
 
-Reference wazuh setup to set the following ports in the firewall:
- - 80/tcp LAN to web01
- - 22/tcp mgmt01 to DMZ
