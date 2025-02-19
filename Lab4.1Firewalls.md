@@ -86,3 +86,14 @@ Create the firewalls with default-action drop and enable-default-log
 
 ![image](https://github.com/user-attachments/assets/f001c77e-fb4f-499a-b7b9-bb149d9de023)
 
+Assign the firewalls to the zones
+
+![image](https://github.com/user-attachments/assets/9bb90e81-4e4b-4419-bd84-be8fb1fed57c)
+
+## LAN-to-MGMT
+
+Requirements:
+ - Allows 1514,1515/tcp from LAN to wazuh
+ - Allows 443/tcp from mgmt01 on LAN to wazuh
+ - Allows 22/tcp from mgmt01 on LAN to wazuh
+ - Allows established traffic back through the related firewall
