@@ -129,3 +129,4 @@ Again, I started with rule 1 to allow established traffic back again, same as th
 
 Then rule 10 to allow any connection to the LAN
 
+![image](https://github.com/user-attachments/assets/d03e3877-330c-4a2f-a3a9-6376e0b2f113)
