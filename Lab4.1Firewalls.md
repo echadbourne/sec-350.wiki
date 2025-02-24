@@ -135,3 +135,6 @@ And finally, I recreated something similar for the MGMT-to-DMZ rule on the MGMT-
 
 <img width="952" alt="Screenshot 2025-02-24 at 1 46 57 PM" src="https://github.com/user-attachments/assets/26584cd8-f5eb-4c17-9c7c-523490accd94" />
 
+## Debugging
+
+I think that once I had reverse-engineered how the configurations can translate to commands, editing the configs were very easy. For debugging, I did a ton of comparison with what I knew worked, and looked at logs (since we enabled logging on all the firewalls). For the most part, I didn't have a ton of issues, and when I did I was able to ask for and get help rather easily.
