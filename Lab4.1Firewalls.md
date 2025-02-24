@@ -131,6 +131,7 @@ Then rule 10 to allow any connection to the LAN
 
 ![image](https://github.com/user-attachments/assets/d03e3877-330c-4a2f-a3a9-6376e0b2f113)
 
-And finally, I recreated something similar for the MGMT-to-DMZ firewall:
+And finally, I recreated something similar for the MGMT-to-DMZ rule on the MGMT-to-LAN firewall:
 
-<img width="828" alt="Screenshot 2025-02-24 at 11 38 21 AM" src="https://github.com/user-attachments/assets/e744f56e-caf4-4f71-b2dd-8a1f79f06fef" />
+<img width="952" alt="Screenshot 2025-02-24 at 1 46 57 PM" src="https://github.com/user-attachments/assets/26584cd8-f5eb-4c17-9c7c-523490accd94" />
+
