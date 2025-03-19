@@ -71,6 +71,12 @@ Here is some more examples:
  - https://github.com/echadbourne/sec-350/wiki/Lab3.1Segmentation
  - https://github.com/echadbourne/ChadbourneSYS-265/wiki/4.1-Containerization
 
+## Reflection
+
+This lab was difficult for me because of all of the ssh weirdness (hence the name) that just continued to give me trouble. Once I figured out how to get the public key to jump (through the use of copy-pasting on mgmt01) I ran into more problems with permissions not being clear (what needed to be owned/read/write whatever) as well as a configuration that I missed that I needed to change. Overall it was very frustrating, so big shout out to Connor for helping sort out my permissions and get it working.
+
+I also ran in to issues with files or directories "not existing," I'm still not sure what that was about but I managed to work around it I guess.
+
 ### Extra sources:
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-centos7
