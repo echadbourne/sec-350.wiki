@@ -65,4 +65,8 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-cento
 
 https://docs.vyos.io/en/latest/configuration/nat/nat44.html
 
-https://github.com/ConnorEast/Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes
+https://github.com/ConnorEast/Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes 
+
+> Connor used this to help me
+
+https://www.howtogeek.com/804179/scp-command-linux/
