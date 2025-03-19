@@ -18,6 +18,4 @@ Then make a key, I did this similar to how I generated keys for log01 before
 
 Copy the public key to jump:
 
-**This section is not finished as this won't work since it is outside the network**
-
-`ssh-copy-id -i jumpkey.pub echadbourne-jump@172.16.50.4`
+I ssh-ed to rw01 from mgmt01, `cat`-ed the public key on rw01, and then ssh-ed to jump from mgmt01. I ssh-ed to my named sudo user, switched to the passwordless user, created the .ssh folder by ssh-ing to a random host, and added the authorized_keys file with the contents of rw01's public key (copied from the other terminal that is connected to rw01)
