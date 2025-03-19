@@ -20,4 +20,4 @@ Copy the public key to jump:
 
 **This section is not finished as this won't work since it is outside the network**
 
-`ssh-copy-id echadbourne-jump@172.16.50.4`
+`ssh-copy-id -i jumpkey.pub echadbourne-jump@172.16.50.4`
