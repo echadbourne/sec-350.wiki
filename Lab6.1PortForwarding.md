@@ -61,6 +61,16 @@ I then created and started the daemon
  - `sudo systemctl enable wazuh-agent`
  - `sudo systemctl start wazuh-agent`
 
+### Netplan
+
+Netplan resources can be found here:
+ - https://github.com/echadbourne/sec-350/wiki/Lab1.1RoutingandDMZ
+
+Here is some more examples:
+ - https://github.com/echadbourne/sec-350/wiki/Lab2.2SyslogOrganization
+ - https://github.com/echadbourne/sec-350/wiki/Lab3.1Segmentation
+ - https://github.com/echadbourne/ChadbourneSYS-265/wiki/4.1-Containerization
+
 ### Extra sources:
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-centos7
