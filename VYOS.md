@@ -40,3 +40,13 @@ Configure a ruleset to set up ip masquerading from anything on the 172.16.50.0/2
  - `set nat source rule 10 translation address masquerade` - set the address scheme to masquerade
 
 _**ALWAYS Commit and Save!**_
+
+## Port Forwarding
+
+I then needed to create a firewall rule to allow port 22 and inbound NAT on the firewall, this is what that looked like:
+
+![image](https://github.com/user-attachments/assets/2de5625e-1a80-4e92-86a9-7fe46a45f02a)
+
+And a rule in the WAN-to-DMZ firewall to allow ssh
+
+![image](https://github.com/user-attachments/assets/3a885e04-2fb1-427b-abd2-54a3914e0074)
