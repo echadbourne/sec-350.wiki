@@ -45,3 +45,10 @@ And a rule in the WAN-to-DMZ firewall to allow ssh
 
 ![image](https://github.com/user-attachments/assets/3a885e04-2fb1-427b-abd2-54a3914e0074)
 
+### Extra sources:
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-centos7
+
+https://docs.vyos.io/en/latest/configuration/nat/nat44.html
+
+https://github.com/ConnorEast/Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes
