@@ -20,6 +20,21 @@ Copy the public key to jump:
 
 I `ssh`-ed to rw01 from mgmt01, `cat`-ed the public key on rw01, and then `ssh`-ed to jump from mgmt01. I `ssh`-ed to my named sudo user, switched to the passwordless user, created the `.ssh` folder by `ssh`-ing to a random host, and added the `authorized_keys` file with the contents of rw01's public key (copied from the other terminal that is connected to rw01)
 
+Permissions for each of the files need to look like this:
+
+![image](https://github.com/user-attachments/assets/e4379314-dc3c-4f3f-bf84-3c140802664c)
+ - `sudo chown -R echadbourne:echadbourne jumpkey`
+ - `sudo chown -R echadbourne:echadbourne jumpkey.pub`
+
+![image](https://github.com/user-attachments/assets/25b32866-c6e3-4587-a7d5-2d397390ccef)
+ - `sudo chmod 700 /home/echadbourne-jump/.ssh`
+ - `sudo chmod 600 /home/echadbourne-jump/.ssh/authorized_keys`
+ - `sudo chown -R echadbourne-jump:echadbourne-jump /home/echadbourne-jump/.ssh
+
+Go to `/etc/ssh/sshd_config` and uncomment "PubkeyAuthentication yes"
+
+Restart sshd after all changes to be safe
+
 I then needed to create a firewall rule to allow port 22 and inbound NAT on the firewall, this is what that looked like:
 
 ![image](https://github.com/user-attachments/assets/2de5625e-1a80-4e92-86a9-7fe46a45f02a)
