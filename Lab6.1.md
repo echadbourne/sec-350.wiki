@@ -45,6 +45,20 @@ And a rule in the WAN-to-DMZ firewall to allow ssh
 
 ![image](https://github.com/user-attachments/assets/3a885e04-2fb1-427b-abd2-54a3914e0074)
 
+## Wazuh
+
+Start by creating the command for the agent installation via the dashboard, then I used curl to get the package on mgmt01 (aka the first half of the command)
+
+Once I had the package, I used scp to get it to jump (in order to get the package in the right place I had to use the root user)
+ - `scp [wazuh agent package] root@172.16.50.4:/home/echadbourne`
+
+And from there I could use my privileged user to run the second have of the command to install the package.
+
+I then created and started the daemon
+ - `sudo systemctl daemon-reload`
+ - `sudo systemctl enable wazuh-agent`
+ - `sudo systemctl start wazuh-agent`
+
 ### Extra sources:
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-centos7
