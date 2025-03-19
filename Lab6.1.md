@@ -35,6 +35,8 @@ Go to `/etc/ssh/sshd_config` and uncomment "PubkeyAuthentication yes"
 
 Restart sshd after all changes to be safe
 
+> Big thanks to Connor East for helping with the ssh part, this was a nightmare
+
 I then needed to create a firewall rule to allow port 22 and inbound NAT on the firewall, this is what that looked like:
 
 ![image](https://github.com/user-attachments/assets/2de5625e-1a80-4e92-86a9-7fe46a45f02a)
