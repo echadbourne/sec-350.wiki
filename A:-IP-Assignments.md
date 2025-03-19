@@ -18,4 +18,4 @@ https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?us
 | mgmt02-elizabet | MGMT | 172.16.200.11 |  |
 | wazuh-elizabeth | MGMT | 172.16.200.10 |  |
 | jump-elizabeth | DMZ | 172.16.50.4 |  |
-| [] | LAN | 172.16.150.4 | dhcp |
+|  | LAN | 172.16.150.4 | dhcp |
