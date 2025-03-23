@@ -3,3 +3,7 @@ Tutorial for installing Nginx:
 
 Tutorial for setting up DHCP on ubuntu:
  - https://idroot.us/set-up-dhcp-server-ubuntu-24-04/
+
+## Initial Setup
+
+Start with the firewall, edge02. I had to add a network interface, connect all of those interfaces to the right network, then go into the box and configure the default password, hostname, and the addresses and descriptions of the network adapters.
