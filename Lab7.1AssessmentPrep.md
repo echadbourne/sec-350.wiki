@@ -22,6 +22,18 @@ Then the nat rules, specifically those for the DMZ to the WAN
 - `set nat source rule 10 source address '172.16.50.0/29'`
 - `set nat source rule 10 translation address 'masquerade'`
 
+I also went ahead and did the configuration for the other nat rules, so we have MGMT:
+- `set nat source rule 30 description 'NAT FROM MGMT TO WAN'`
+- `set nat source rule 30 outbound-interface 'eth0'`
+- `set nat source rule 30 source address '172.16.200.0/28'`
+- `set nat source rule 30 translation address 'masquerade'`
+
+And LAN:
+- `set nat source rule 110 description 'NAT FROM LAN TO WAN'`
+- `set nat source rule 110 outbound-interface 'eth0'`
+- `set nat source rule 110 source address '172.16.150.0/24'`
+- `set nat source rule 110 translation address 'masquerade'`
+
 Next DNS forwarding
 - `set service dns forwarding allow-from '172.16.50.0/29'`
 - `set service dns forwarding allow-from '172.16.150.0/24'`
