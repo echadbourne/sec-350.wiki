@@ -40,3 +40,5 @@ Next DNS forwarding
 - `set service dns forwarding listen-address '172.16.50.2'`
 - `set service dns forwarding listen-address '172.16.150.2'`
 - `set service dns forwarding system`
+
+Next refer to lab 3.1
