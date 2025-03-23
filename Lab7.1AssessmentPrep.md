@@ -21,3 +21,10 @@ Then the nat rules, specifically those for the DMZ to the WAN
 - `set nat source rule 10 outbound-interface 'eth0'`
 - `set nat source rule 10 source address '172.16.50.0/29'`
 - `set nat source rule 10 translation address 'masquerade'`
+
+Next DNS forwarding
+- `set service dns forwarding allow-from '172.16.50.0/29'`
+- `set service dns forwarding allow-from '172.16.150.0/24'`
+- `set service dns forwarding listen-address '172.16.50.2'`
+- `set service dns forwarding listen-address '172.16.150.2'`
+- `set service dns forwarding system`
