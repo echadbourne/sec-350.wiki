@@ -74,3 +74,7 @@ Start with basic setup, change user password and configure ip information
 
 Next I set a static route so traveler would know where to send packets destined for anything that's behind my firewall:
  - `route add 172.16.0.0 MASK 255.255.0.0 10.0.17.131` - From an elevated cmd
+
+### ssh keys
+
+To get the public key to jump I think I will have to use ssh, for some reason I cannot access traveler from mgmt making it hard to use the same method I used before
