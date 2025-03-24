@@ -44,3 +44,8 @@ Next DNS forwarding
 Now to advertise the routes for the DMZ on the LAN so FWMGMT can see it
 - `set protocols rip interface eth2` - "eth2" should be whichever interface is the LAN
 - `set protocols rip network '172.16.50.0/29'`
+
+At this point basic connectivity should be up and running for the LAN and DMZ, and the MGMT firewall remains untouched, so I move on to the nginx and dhcp setups
+
+## Nginx
+
