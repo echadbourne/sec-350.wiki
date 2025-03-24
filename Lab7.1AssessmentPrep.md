@@ -65,3 +65,7 @@ Then apply with `sudo netplan apply`, and check if it applied with `ip a`
 ### Installing Nginx
 
 Do a `sudo apt update`, then `sudo apt install nginx`
+
+## Traveller
+
+Start with basic setup, change user password and configure ip information
