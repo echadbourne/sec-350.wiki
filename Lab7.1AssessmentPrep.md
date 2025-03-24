@@ -41,4 +41,6 @@ Next DNS forwarding
 - `set service dns forwarding listen-address '172.16.150.2'`
 - `set service dns forwarding system`
 
-Next refer to lab 3.1
+Now to advertise the routes for the DMZ on the LAN so FWMGMT can see it
+- `set protocols rip interface eth2` - "eth2" should be whichever interface is the LAN
+- `set protocols rip network '172.16.50.0/29'`
