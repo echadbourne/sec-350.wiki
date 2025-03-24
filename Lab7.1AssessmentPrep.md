@@ -52,3 +52,4 @@ At this point basic connectivity should be up and running for the LAN and DMZ, a
 To begin with I needed to do the initial setup for the ubuntu nginx server, including netplan, hostname, and local admin user.
  - Make sure to use `adduser` on ubuntu rather than `useradd`
 
+There is an example of a netplan config for another ubuntu server here: https://github.com/echadbourne/sec-350/wiki/Lab3.1Segmentation
