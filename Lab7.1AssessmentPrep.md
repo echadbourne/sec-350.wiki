@@ -62,4 +62,6 @@ Here is how I configured it for this server:
 Then apply with `sudo netplan apply`, and check if it applied with `ip a`
 > Note: Make sure to use two spaces as the indents for a yaml
 
+### Installing Nginx
 
+Do a `sudo apt update`, then `sudo apt install nginx`
