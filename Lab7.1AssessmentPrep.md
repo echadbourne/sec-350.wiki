@@ -71,3 +71,6 @@ Do a `sudo apt update`, then `sudo apt install nginx`
 Start with basic setup, change user password and configure ip information
 
 > I had an issue where it refused to release the apipa address, the tutorial here helped me: https://gayanstechblog.wordpress.com/2019/08/14/how-to-disable-ip-auto-configuration-in-server/
+
+Next I set a static route so traveler would know where to send packets destined for anything that's behind my firewall:
+ - `route add 172.16.0.0 MASK 255.255.0.0 10.0.17.131` - From an elevated cmd
