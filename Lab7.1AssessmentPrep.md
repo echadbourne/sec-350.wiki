@@ -50,3 +50,5 @@ At this point basic connectivity should be up and running for the LAN and DMZ, a
 ## Nginx
 
 To begin with I needed to do the initial setup for the ubuntu nginx server, including netplan, hostname, and local admin user.
+ - Make sure to use `adduser` on ubuntu rather than `useradd`
+
