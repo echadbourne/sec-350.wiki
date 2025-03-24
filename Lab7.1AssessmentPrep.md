@@ -59,6 +59,7 @@ Here is how I configured it for this server:
 
 ![image](https://github.com/user-attachments/assets/1247bb8a-a755-4d00-8a6a-e541e8765481)
 
-Then apply with `sudo netplan apply`
+Then apply with `sudo netplan apply`, and check if it applied with `ip a`
+> Note: Make sure to use two spaces as the indents for a yaml
 
 
