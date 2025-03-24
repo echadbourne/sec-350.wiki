@@ -29,7 +29,7 @@ Permissions for each of the files need to look like this:
 ![image](https://github.com/user-attachments/assets/25b32866-c6e3-4587-a7d5-2d397390ccef)
  - `sudo chmod 700 /home/echadbourne-jump/.ssh`
  - `sudo chmod 600 /home/echadbourne-jump/.ssh/authorized_keys`
- - `sudo chown -R echadbourne-jump:echadbourne-jump /home/echadbourne-jump/.ssh
+ - `sudo chown -R echadbourne-jump:echadbourne-jump /home/echadbourne-jump/.ssh`
 
 Go to `/etc/ssh/sshd_config` and uncomment "PubkeyAuthentication yes"
 
