@@ -54,3 +54,11 @@ To begin with I needed to do the initial setup for the ubuntu nginx server, incl
  - `usermod -aG [group] [user]`
 
 There is an example of a netplan config for another ubuntu server here: https://github.com/echadbourne/sec-350/wiki/Lab3.1Segmentation
+
+Here is how I configured it for this server:
+
+![image](https://github.com/user-attachments/assets/1247bb8a-a755-4d00-8a6a-e541e8765481)
+
+Then apply with `sudo netplan apply`
+
+
