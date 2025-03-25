@@ -82,3 +82,5 @@ https://www.tecmint.com/ssh-passwordless-login-with-putty/
 Generate a new ssh key with PuTTYgen, give the key a relevant comment, and a passphrase. Save the public and private keys somewhere safe, copy the public key output on the top, and put that in a file to be sent to jump via github
 
 Get the pubkey to jump by pushing it to github, cloning the repo with mgmt, and copy/pasting the output into the authorized_keys file on jump
+
+> Also make sure to set the net destination firewall configurations at this point, as seen in the config files
