@@ -78,3 +78,5 @@ Next I set a static route so traveler would know where to send packets destined 
 ### ssh keys
 
 > To get the public key to jump I think I will have to use ssh, for some reason I cannot access traveler from mgmt making it hard to use the same method I used before. I can also push it to github and pull it to mgmt that way.
+
+https://www.tecmint.com/ssh-passwordless-login-with-putty/
