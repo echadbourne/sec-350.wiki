@@ -84,3 +84,9 @@ Generate a new ssh key with PuTTYgen, give the key a relevant comment, and a pas
 Get the pubkey to jump by pushing it to github, cloning the repo with mgmt, and copy/pasting the output into the authorized_keys file on jump
 
 > Also make sure to set the net destination firewall configurations at this point, as seen in the config files
+
+## Agenda
+
+Still left to do:
+ - fix github connection and push firewall
+ - fix dhcp
