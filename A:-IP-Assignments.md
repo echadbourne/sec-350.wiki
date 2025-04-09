@@ -17,5 +17,5 @@ https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?us
 | fwmgmt-elizabeth | LAN | 172.16.150.3 |  |
 |  | LAN | 172.16.150.4 | dhcp |
 | fwmgmt-elizabeth | MGMT | 172.16.200.2 |  |
-| mgmt02-elizabet (jump) | MGMT | 172.16.200.11 |  |
-| wazuh-elizabeth | MGMT | 172.16.200.10 |  |
+| mgmt02-elizabet | MGMT | 172.16.200.11 |  |
+| wazuh-elizabeth (jump) | MGMT | 172.16.200.10 |  |
