@@ -12,3 +12,7 @@ OR Putty Method
 
 <img width="452" alt="Screenshot 2025-04-13 at 12 20 37 PM" src="https://github.com/user-attachments/assets/6f2199ae-d074-43b8-8c4c-4ff50afc3be3" />
 
+Edit /etc/ssh/sshd_config
+
+GatewayPorts yes
+
