@@ -4,3 +4,6 @@ To start with I needed to do some magic with ssh to make the key work for both P
 
 and then I was able to ssh to jump via powershell AND Putty
  - `ssh -i .ssh\id_rsa echadbourne-jump@10.0.17.131`
+
+In progress command (does not work)
+- `ssh -p 22 -L 1337:10.0.0.1:3389 user@172.26.0.1 -i <sshPrivateKey>`
