@@ -6,4 +6,4 @@ and then I was able to ssh to jump via powershell AND Putty
  - `ssh -i .ssh\id_rsa echadbourne-jump@10.0.17.131`
 
 In progress command (does not work)
-- `ssh -p 22 -L 1337:10.0.0.1:3389 user@172.26.0.1 -i <sshPrivateKey>`
+- `ssh -p 22 -L 9999:172.16.200.11:3389 echadbourne-jump@10.0.17.131 -i .ssh\id_rsa`
