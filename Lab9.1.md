@@ -7,3 +7,8 @@ and then I was able to ssh to jump via powershell AND Putty
 
 In progress command (does not work)
 - `ssh -p 22 -L 9999:172.16.200.11:3389 echadbourne-jump@10.0.17.131 -i .ssh\id_rsa`
+
+OR Putty Method
+
+<img width="452" alt="Screenshot 2025-04-13 at 12 20 37 PM" src="https://github.com/user-attachments/assets/6f2199ae-d074-43b8-8c4c-4ff50afc3be3" />
+
