@@ -34,3 +34,7 @@ TCP
  - 1025 - 5000
  - 49152 - 65535
 
+![image](https://github.com/user-attachments/assets/ec1a3e75-50d5-4fe8-a254-312ee5eac26d)
+
+![image](https://github.com/user-attachments/assets/2dde198c-6ae2-4b0e-ae57-3d1e70cea96a)
+
