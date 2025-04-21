@@ -59,3 +59,9 @@ Connect wks01 to wazuh by following the instructions in the "deploy a new agent"
  - Make sure to run it in a privileged powershell prompt
 
 You can start the wazuh service with `NET START WazuhSvc`
+
+For MGMT02, you can follow the same procedure, however I ended up opening my firewalls temporarily to allow mgmt02 to download the wazuh manager package. This meant a rule 999 on both edge and fwmgmt to allow all traffic coming from 172.16.200.11 (mgmt02-elizabeth) and a quick `invoke-webrequest champlain.edu` to test connectivity. Once the package was downloaded and installed, both rules were promptly deleted
+
+> You also may be able to download the package on mgmt01 and scp it to mgmt02, but I had no luck with this. You at least would need to add a rule to allow port 22 on mgmt02, which I tried with this command: `netsh advfirewall firewall add rule name="Open SSH Port 22" dir=in action=allow protocol=TCP localport=22 remoteip=any`
+
+![image](https://github.com/user-attachments/assets/1c2a9a3f-5539-48c0-a3ec-037c1fa78f7d)
