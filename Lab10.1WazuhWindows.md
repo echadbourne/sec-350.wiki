@@ -15,6 +15,8 @@ https://learn.microsoft.com/en-us/answers/questions/901610/tcp-and-ud-ports-requ
 
 Based on this research, it seems that the ports I need to allow for communication are as follows:
 
+> These ports were allowed on fwmgmt on the LAN-to-MGMT firewall
+
 UDP
  - 88
  - 135
