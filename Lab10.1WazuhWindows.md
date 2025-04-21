@@ -50,3 +50,10 @@ TCP
 Make sure to point the wks at mgmt02 for dns, and connect it to the domain!
 
 > In order to find the few ports I was missing from my research, I ran wireshark and allowed any ports I saw wks trying to use to connect to mgmt02
+
+## Wazuh
+
+Connect wks01 to wazuh by following the instructions in the "deploy a new agent" tool and running the command it generates. Make sure to create a new windows group beforehand.
+ - Make sure to run it in a privileged powershell prompt
+
+You can start the wazuh service with `NET START WazuhSvc`
