@@ -47,3 +47,6 @@ TCP
 >
 > I also learned that you can copy rules, such as `copy rule 30 to rule 31` to also reduce the amount of typing you have to do
 
+Make sure to point the wks at mgmt02 for dns, and connect it to the domain!
+
+> In order to find the few ports I was missing from my research, I ran wireshark and allowed any ports I saw wks trying to use to connect to mgmt02
