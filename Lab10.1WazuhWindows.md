@@ -18,7 +18,6 @@ Based on this research, it seems that the ports I need to allow for communicatio
 UDP
  - 88
  - 135
- - 138 - file replication service
  - 389
  - 445
  - 464
@@ -28,7 +27,6 @@ UDP
 
 TCP
  - 135
- - 139 - file replication service
  - 445
  - 464
  - 3268 and 3269
