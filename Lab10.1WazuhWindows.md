@@ -38,3 +38,9 @@ TCP
 
 ![image](https://github.com/user-attachments/assets/2dde198c-6ae2-4b0e-ae57-3d1e70cea96a)
 
+### Vyos Aside
+
+During this I learned that you can edit a firewall such as `edit firewall name LAN-to-MGMT` to only edit rule within there, this reduces the amount of typing you have to do.
+
+I also learned that you can copy rules, such as `copy rule 30 to rule 31` to also reduce the amount of typing you have to do
+
